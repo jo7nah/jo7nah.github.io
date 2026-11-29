@@ -422,6 +422,10 @@ main {
     }
 }
 
+#hero-container3d canvas {
+    margin: 0 auto;
+}
+
 
 .project-wrapper {
     position: relative;
