@@ -422,9 +422,9 @@ main {
     }
 }
 
-#hero-container3d canvas {
-    margin: 0 auto;
-}
+/* #hero-container3d {
+    display: inline-block;
+} */
 
 
 .project-wrapper {
