@@ -795,7 +795,7 @@ main {
     }
 }
 
-#typeshit-subpage {
+.single-project-subpage {
     & h3 {
         margin-bottom: var(--spacing-24);
     }

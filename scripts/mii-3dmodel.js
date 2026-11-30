@@ -151,5 +151,10 @@ document.onpointermove = (e) => {
   pointerY = e.clientY;
 }
 
+document.onmousemove = (e) => {
+  pointerX = e.clientX;
+  pointerY = e.clientY;
+}
+
 //Start the 3D rendering
 animate();
