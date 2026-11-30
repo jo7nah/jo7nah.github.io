@@ -628,7 +628,7 @@ main {
     }
 
     & .resume-list {
-        margin-bottom: var(--spacing-48);
+        margin-bottom: var(--spacing-64);
         gap: var(--spacing-32);
     }
 
