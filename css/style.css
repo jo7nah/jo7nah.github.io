@@ -35,7 +35,7 @@
     --dark-primary-color: hsla(150, 80%, 40%, 1);
     --dark-background-color: hsla(160, 40%, 4%, 1);
     --dark-text-color: hsla(150, 40%, 90%, 1);
-    --dark-transparency-background: hsla(160, 40%, 10%, .7);
+    --dark-transparency-background: hsla(160, 40%, 10%, .8);
     --dark-stroke: hsla(150, 20%, 50%, .4);
     --dark-highlight: hsla(150, 20%, 20%, .25);
     --dark-button-tint: hsla(0, 0%, 100%, .05);
